@@ -1,0 +1,536 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9C289A5E29CFC68600E3B833 /* TouchDown_AppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A5D29CFC68600E3B833 /* TouchDown_AppApp.swift */; };
+		9C289A6029CFC68600E3B833 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A5F29CFC68600E3B833 /* ContentView.swift */; };
+		9C289A6229CFC68800E3B833 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C289A6129CFC68800E3B833 /* Assets.xcassets */; };
+		9C289A6529CFC68800E3B833 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C289A6429CFC68800E3B833 /* Preview Assets.xcassets */; };
+		9C289A7729CFC78F00E3B833 /* player.json in Resources */ = {isa = PBXBuildFile; fileRef = 9C289A7329CFC78F00E3B833 /* player.json */; };
+		9C289A7829CFC78F00E3B833 /* brand.json in Resources */ = {isa = PBXBuildFile; fileRef = 9C289A7429CFC78F00E3B833 /* brand.json */; };
+		9C289A7929CFC78F00E3B833 /* category.json in Resources */ = {isa = PBXBuildFile; fileRef = 9C289A7529CFC78F00E3B833 /* category.json */; };
+		9C289A7A29CFC78F00E3B833 /* product.json in Resources */ = {isa = PBXBuildFile; fileRef = 9C289A7629CFC78F00E3B833 /* product.json */; };
+		9C289A8529CFC98900E3B833 /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A8429CFC98900E3B833 /* Constant.swift */; };
+		9C289A8729CFCAC600E3B833 /* FooterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A8629CFCAC600E3B833 /* FooterView.swift */; };
+		9C289A8929D0AC5700E3B833 /* NavigationBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A8829D0AC5700E3B833 /* NavigationBarView.swift */; };
+		9C289A8B29D0ADD700E3B833 /* LogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A8A29D0ADD700E3B833 /* LogoView.swift */; };
+		9C289A8D29D0CDC800E3B833 /* CodableBundleExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A8C29D0CDC800E3B833 /* CodableBundleExtension.swift */; };
+		9C289A9129D0CE2300E3B833 /* PlayerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A9029D0CE2300E3B833 /* PlayerModel.swift */; };
+		9C289A9329D0CF4500E3B833 /* FeaturedItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A9229D0CF4500E3B833 /* FeaturedItemView.swift */; };
+		9C289A9529D0D08000E3B833 /* FeaturedTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A9429D0D08000E3B833 /* FeaturedTabView.swift */; };
+		9C289A9729D26D9700E3B833 /* CategoryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A9629D26D9700E3B833 /* CategoryModel.swift */; };
+		9C289A9929D26EE600E3B833 /* CategoryItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A9829D26EE600E3B833 /* CategoryItemView.swift */; };
+		9C289A9B29D270F100E3B833 /* CategoryGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A9A29D270F100E3B833 /* CategoryGridView.swift */; };
+		9C289A9D29D2731100E3B833 /* SectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A9C29D2731100E3B833 /* SectionView.swift */; };
+		9C289A9F29D2FE1F00E3B833 /* TitleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289A9E29D2FE1F00E3B833 /* TitleView.swift */; };
+		9C289AA129D2FF0B00E3B833 /* ProductModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AA029D2FF0B00E3B833 /* ProductModel.swift */; };
+		9C289AA329D3000E00E3B833 /* ProductItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AA229D3000E00E3B833 /* ProductItemView.swift */; };
+		9C289AA529D3064C00E3B833 /* BrandModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AA429D3064C00E3B833 /* BrandModel.swift */; };
+		9C289AA729D306D100E3B833 /* BrandItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AA629D306D100E3B833 /* BrandItemView.swift */; };
+		9C289AA929D307CF00E3B833 /* BrandGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AA829D307CF00E3B833 /* BrandGridView.swift */; };
+		9C289AAB29D30AA700E3B833 /* ProductDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AAA29D30AA700E3B833 /* ProductDetailView.swift */; };
+		9C289AAD29D30DBB00E3B833 /* NavbarDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AAC29D30DBB00E3B833 /* NavbarDetailView.swift */; };
+		9C289AAF29D30ECD00E3B833 /* HeaderDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AAE29D30ECD00E3B833 /* HeaderDetailView.swift */; };
+		9C289AB129D30F8400E3B833 /* TopPartDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AB029D30F8400E3B833 /* TopPartDetailView.swift */; };
+		9C289AB329D3160F00E3B833 /* CustomShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AB229D3160F00E3B833 /* CustomShape.swift */; };
+		9C289AB529D318FA00E3B833 /* RatingsSizesDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AB429D318FA00E3B833 /* RatingsSizesDetailView.swift */; };
+		9C289AB729D31BEF00E3B833 /* QuantityFavouriteDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AB629D31BEF00E3B833 /* QuantityFavouriteDetailView.swift */; };
+		9C289AB929D31E1F00E3B833 /* AddToCartDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289AB829D31E1F00E3B833 /* AddToCartDetailView.swift */; };
+		9C289ABB29D32A1B00E3B833 /* Shop.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C289ABA29D32A1B00E3B833 /* Shop.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		9C289A5A29CFC68600E3B833 /* TouchDown-App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "TouchDown-App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C289A5D29CFC68600E3B833 /* TouchDown_AppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchDown_AppApp.swift; sourceTree = "<group>"; };
+		9C289A5F29CFC68600E3B833 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9C289A6129CFC68800E3B833 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9C289A6429CFC68800E3B833 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		9C289A7329CFC78F00E3B833 /* player.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = player.json; sourceTree = "<group>"; };
+		9C289A7429CFC78F00E3B833 /* brand.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = brand.json; sourceTree = "<group>"; };
+		9C289A7529CFC78F00E3B833 /* category.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = category.json; sourceTree = "<group>"; };
+		9C289A7629CFC78F00E3B833 /* product.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = product.json; sourceTree = "<group>"; };
+		9C289A7C29CFC7E800E3B833 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		9C289A8429CFC98900E3B833 /* Constant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constant.swift; sourceTree = "<group>"; };
+		9C289A8629CFCAC600E3B833 /* FooterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FooterView.swift; sourceTree = "<group>"; };
+		9C289A8829D0AC5700E3B833 /* NavigationBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationBarView.swift; sourceTree = "<group>"; };
+		9C289A8A29D0ADD700E3B833 /* LogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogoView.swift; sourceTree = "<group>"; };
+		9C289A8C29D0CDC800E3B833 /* CodableBundleExtension.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CodableBundleExtension.swift; sourceTree = "<group>"; };
+		9C289A9029D0CE2300E3B833 /* PlayerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerModel.swift; sourceTree = "<group>"; };
+		9C289A9229D0CF4500E3B833 /* FeaturedItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeaturedItemView.swift; sourceTree = "<group>"; };
+		9C289A9429D0D08000E3B833 /* FeaturedTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeaturedTabView.swift; sourceTree = "<group>"; };
+		9C289A9629D26D9700E3B833 /* CategoryModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryModel.swift; sourceTree = "<group>"; };
+		9C289A9829D26EE600E3B833 /* CategoryItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryItemView.swift; sourceTree = "<group>"; };
+		9C289A9A29D270F100E3B833 /* CategoryGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryGridView.swift; sourceTree = "<group>"; };
+		9C289A9C29D2731100E3B833 /* SectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionView.swift; sourceTree = "<group>"; };
+		9C289A9E29D2FE1F00E3B833 /* TitleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleView.swift; sourceTree = "<group>"; };
+		9C289AA029D2FF0B00E3B833 /* ProductModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductModel.swift; sourceTree = "<group>"; };
+		9C289AA229D3000E00E3B833 /* ProductItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductItemView.swift; sourceTree = "<group>"; };
+		9C289AA429D3064C00E3B833 /* BrandModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandModel.swift; sourceTree = "<group>"; };
+		9C289AA629D306D100E3B833 /* BrandItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandItemView.swift; sourceTree = "<group>"; };
+		9C289AA829D307CF00E3B833 /* BrandGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandGridView.swift; sourceTree = "<group>"; };
+		9C289AAA29D30AA700E3B833 /* ProductDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailView.swift; sourceTree = "<group>"; };
+		9C289AAC29D30DBB00E3B833 /* NavbarDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavbarDetailView.swift; sourceTree = "<group>"; };
+		9C289AAE29D30ECD00E3B833 /* HeaderDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeaderDetailView.swift; sourceTree = "<group>"; };
+		9C289AB029D30F8400E3B833 /* TopPartDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopPartDetailView.swift; sourceTree = "<group>"; };
+		9C289AB229D3160F00E3B833 /* CustomShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomShape.swift; sourceTree = "<group>"; };
+		9C289AB429D318FA00E3B833 /* RatingsSizesDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingsSizesDetailView.swift; sourceTree = "<group>"; };
+		9C289AB629D31BEF00E3B833 /* QuantityFavouriteDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuantityFavouriteDetailView.swift; sourceTree = "<group>"; };
+		9C289AB829D31E1F00E3B833 /* AddToCartDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddToCartDetailView.swift; sourceTree = "<group>"; };
+		9C289ABA29D32A1B00E3B833 /* Shop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shop.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9C289A5729CFC68600E3B833 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9C289A5129CFC68600E3B833 = {
+			isa = PBXGroup;
+			children = (
+				9C289A5C29CFC68600E3B833 /* TouchDown-App */,
+				9C289A5B29CFC68600E3B833 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9C289A5B29CFC68600E3B833 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9C289A5A29CFC68600E3B833 /* TouchDown-App.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9C289A5C29CFC68600E3B833 /* TouchDown-App */ = {
+			isa = PBXGroup;
+			children = (
+				9C289A7D29CFC89E00E3B833 /* App */,
+				9C289A7E29CFC8A800E3B833 /* View */,
+				9C289A7B29CFC7AD00E3B833 /* Data */,
+				9C289A8129CFC8C900E3B833 /* Model */,
+				9C289A8229CFC8D300E3B833 /* Extention */,
+				9C289A8329CFC8F400E3B833 /* Utility */,
+				9C289A7C29CFC7E800E3B833 /* Info.plist */,
+				9C289A6129CFC68800E3B833 /* Assets.xcassets */,
+				9C289A6329CFC68800E3B833 /* Preview Content */,
+			);
+			path = "TouchDown-App";
+			sourceTree = "<group>";
+		};
+		9C289A6329CFC68800E3B833 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				9C289A6429CFC68800E3B833 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		9C289A7B29CFC7AD00E3B833 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				9C289A7429CFC78F00E3B833 /* brand.json */,
+				9C289A7529CFC78F00E3B833 /* category.json */,
+				9C289A7329CFC78F00E3B833 /* player.json */,
+				9C289A7629CFC78F00E3B833 /* product.json */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		9C289A7D29CFC89E00E3B833 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9C289A5D29CFC68600E3B833 /* TouchDown_AppApp.swift */,
+				9C289A5F29CFC68600E3B833 /* ContentView.swift */,
+				9C289AAA29D30AA700E3B833 /* ProductDetailView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9C289A7E29CFC8A800E3B833 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				9C289A7F29CFC8AD00E3B833 /* Home */,
+				9C289A8029CFC8B400E3B833 /* Detail */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		9C289A7F29CFC8AD00E3B833 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				9C289A8629CFCAC600E3B833 /* FooterView.swift */,
+				9C289A8829D0AC5700E3B833 /* NavigationBarView.swift */,
+				9C289A8A29D0ADD700E3B833 /* LogoView.swift */,
+				9C289A9229D0CF4500E3B833 /* FeaturedItemView.swift */,
+				9C289A9429D0D08000E3B833 /* FeaturedTabView.swift */,
+				9C289A9829D26EE600E3B833 /* CategoryItemView.swift */,
+				9C289A9A29D270F100E3B833 /* CategoryGridView.swift */,
+				9C289A9C29D2731100E3B833 /* SectionView.swift */,
+				9C289A9E29D2FE1F00E3B833 /* TitleView.swift */,
+				9C289AA229D3000E00E3B833 /* ProductItemView.swift */,
+				9C289AA629D306D100E3B833 /* BrandItemView.swift */,
+				9C289AA829D307CF00E3B833 /* BrandGridView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		9C289A8029CFC8B400E3B833 /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				9C289AAC29D30DBB00E3B833 /* NavbarDetailView.swift */,
+				9C289AAE29D30ECD00E3B833 /* HeaderDetailView.swift */,
+				9C289AB029D30F8400E3B833 /* TopPartDetailView.swift */,
+				9C289AB429D318FA00E3B833 /* RatingsSizesDetailView.swift */,
+				9C289AB629D31BEF00E3B833 /* QuantityFavouriteDetailView.swift */,
+				9C289AB829D31E1F00E3B833 /* AddToCartDetailView.swift */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		9C289A8129CFC8C900E3B833 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				9C289A9029D0CE2300E3B833 /* PlayerModel.swift */,
+				9C289A9629D26D9700E3B833 /* CategoryModel.swift */,
+				9C289AA029D2FF0B00E3B833 /* ProductModel.swift */,
+				9C289AA429D3064C00E3B833 /* BrandModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		9C289A8229CFC8D300E3B833 /* Extention */ = {
+			isa = PBXGroup;
+			children = (
+				9C289A8C29D0CDC800E3B833 /* CodableBundleExtension.swift */,
+			);
+			path = Extention;
+			sourceTree = "<group>";
+		};
+		9C289A8329CFC8F400E3B833 /* Utility */ = {
+			isa = PBXGroup;
+			children = (
+				9C289A8429CFC98900E3B833 /* Constant.swift */,
+				9C289AB229D3160F00E3B833 /* CustomShape.swift */,
+				9C289ABA29D32A1B00E3B833 /* Shop.swift */,
+			);
+			path = Utility;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9C289A5929CFC68600E3B833 /* TouchDown-App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C289A6829CFC68800E3B833 /* Build configuration list for PBXNativeTarget "TouchDown-App" */;
+			buildPhases = (
+				9C289A5629CFC68600E3B833 /* Sources */,
+				9C289A5729CFC68600E3B833 /* Frameworks */,
+				9C289A5829CFC68600E3B833 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "TouchDown-App";
+			productName = "TouchDown-App";
+			productReference = 9C289A5A29CFC68600E3B833 /* TouchDown-App.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9C289A5229CFC68600E3B833 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					9C289A5929CFC68600E3B833 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+				};
+			};
+			buildConfigurationList = 9C289A5529CFC68600E3B833 /* Build configuration list for PBXProject "TouchDown-App" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9C289A5129CFC68600E3B833;
+			productRefGroup = 9C289A5B29CFC68600E3B833 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9C289A5929CFC68600E3B833 /* TouchDown-App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9C289A5829CFC68600E3B833 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C289A7729CFC78F00E3B833 /* player.json in Resources */,
+				9C289A7829CFC78F00E3B833 /* brand.json in Resources */,
+				9C289A7929CFC78F00E3B833 /* category.json in Resources */,
+				9C289A6529CFC68800E3B833 /* Preview Assets.xcassets in Resources */,
+				9C289A6229CFC68800E3B833 /* Assets.xcassets in Resources */,
+				9C289A7A29CFC78F00E3B833 /* product.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9C289A5629CFC68600E3B833 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C289A6029CFC68600E3B833 /* ContentView.swift in Sources */,
+				9C289AAF29D30ECD00E3B833 /* HeaderDetailView.swift in Sources */,
+				9C289AB129D30F8400E3B833 /* TopPartDetailView.swift in Sources */,
+				9C289A8B29D0ADD700E3B833 /* LogoView.swift in Sources */,
+				9C289A9129D0CE2300E3B833 /* PlayerModel.swift in Sources */,
+				9C289A8729CFCAC600E3B833 /* FooterView.swift in Sources */,
+				9C289A9329D0CF4500E3B833 /* FeaturedItemView.swift in Sources */,
+				9C289AA329D3000E00E3B833 /* ProductItemView.swift in Sources */,
+				9C289AB929D31E1F00E3B833 /* AddToCartDetailView.swift in Sources */,
+				9C289AA929D307CF00E3B833 /* BrandGridView.swift in Sources */,
+				9C289AB529D318FA00E3B833 /* RatingsSizesDetailView.swift in Sources */,
+				9C289A5E29CFC68600E3B833 /* TouchDown_AppApp.swift in Sources */,
+				9C289AAB29D30AA700E3B833 /* ProductDetailView.swift in Sources */,
+				9C289A8529CFC98900E3B833 /* Constant.swift in Sources */,
+				9C289A9B29D270F100E3B833 /* CategoryGridView.swift in Sources */,
+				9C289A9729D26D9700E3B833 /* CategoryModel.swift in Sources */,
+				9C289A8D29D0CDC800E3B833 /* CodableBundleExtension.swift in Sources */,
+				9C289A9D29D2731100E3B833 /* SectionView.swift in Sources */,
+				9C289AA729D306D100E3B833 /* BrandItemView.swift in Sources */,
+				9C289A9929D26EE600E3B833 /* CategoryItemView.swift in Sources */,
+				9C289A9529D0D08000E3B833 /* FeaturedTabView.swift in Sources */,
+				9C289AAD29D30DBB00E3B833 /* NavbarDetailView.swift in Sources */,
+				9C289AB329D3160F00E3B833 /* CustomShape.swift in Sources */,
+				9C289A8929D0AC5700E3B833 /* NavigationBarView.swift in Sources */,
+				9C289ABB29D32A1B00E3B833 /* Shop.swift in Sources */,
+				9C289AA529D3064C00E3B833 /* BrandModel.swift in Sources */,
+				9C289A9F29D2FE1F00E3B833 /* TitleView.swift in Sources */,
+				9C289AB729D31BEF00E3B833 /* QuantityFavouriteDetailView.swift in Sources */,
+				9C289AA129D2FF0B00E3B833 /* ProductModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9C289A6629CFC68800E3B833 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9C289A6729CFC68800E3B833 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9C289A6929CFC68800E3B833 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TouchDown-App/Preview Content\"";
+				DEVELOPMENT_TEAM = PU22F8J8A2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "TouchDown-App/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.albraa.TouchDown-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9C289A6A29CFC68800E3B833 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TouchDown-App/Preview Content\"";
+				DEVELOPMENT_TEAM = PU22F8J8A2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "TouchDown-App/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.albraa.TouchDown-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9C289A5529CFC68600E3B833 /* Build configuration list for PBXProject "TouchDown-App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C289A6629CFC68800E3B833 /* Debug */,
+				9C289A6729CFC68800E3B833 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9C289A6829CFC68800E3B833 /* Build configuration list for PBXNativeTarget "TouchDown-App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C289A6929CFC68800E3B833 /* Debug */,
+				9C289A6A29CFC68800E3B833 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9C289A5229CFC68600E3B833 /* Project object */;
+}
